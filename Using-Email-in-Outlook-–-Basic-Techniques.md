@@ -32,4 +32,4 @@ Find the option “New email” will appear at the upper-left right corner of th
 * Fill out all details in form
 * Click the send button to send it
 
-Even though, reading, answering, and creating an email is very easy task. If still having any problem related Outlook, feel free to contact our technician +1-877-229-6322. Our technician will help you in getting rid of all the problems by just sitting in home.
+Even though, reading, answering, and creating an email is very easy task. If still having any problem related Outlook, feel free to contact our technician at [Hotmail helpline](http://www.hotmailtechnicalsupporthelpline.com/hotmail-help.html) number +1-877-229-6322. Our technician will 24 hours 7 days available to help you in getting rid of all the problems by just sitting in home.
